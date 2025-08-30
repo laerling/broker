@@ -1,0 +1,5 @@
+# broker
+
+Asynchronously send stuff between devices, end-to-end encrypted.
+
+I often want to have a file on the fly on my phone that I have on another device, but I don't want to explicitly sync this set of files between devices. So I need a mechanism to asynchronously ask for that file and let it be sent to the device next time another one that has the file is online.
